@@ -1,2 +1,2 @@
-# Index.html
+# index.html
 Personal expenses manager
